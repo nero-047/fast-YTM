@@ -1,4 +1,4 @@
-from app.clients.ytmusic_client import YTMusicClient
+from clients.ytmusic_client import YTMusicClient
 
 
 class SearchService:

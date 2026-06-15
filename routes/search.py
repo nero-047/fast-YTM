@@ -1,7 +1,7 @@
 from fastapi import APIRouter, Depends
 
-from app.core.dependencies import get_ytmusic
-from app.clients.ytmusic_client import YTMusicClient
+from core.dependencies import get_ytmusic
+from clients.ytmusic_client import YTMusicClient
 
 router = APIRouter(
     prefix="/search",

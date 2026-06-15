@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from app.routes.search import router as search_router
+from routes.search import router as search_router
 
 app = FastAPI(
     title="YTMusic API",
