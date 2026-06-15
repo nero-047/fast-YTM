@@ -2,6 +2,6 @@ from ytmusicapi import YTMusic
 
 yt = YTMusic()
 
-results = yt.search("aespa")
-
-print(results[:3])
+print(hasattr(yt, "get_charts"))
+print(hasattr(yt, "get_mood_categories"))
+print(hasattr(yt, "get_mood_playlists"))
