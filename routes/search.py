@@ -9,9 +9,14 @@ router = APIRouter(
 )
 
 
-@router.get("/")
+@router.get("")
 async def search(
     q: str,
     ytmusic: YTMusicClient = Depends(get_ytmusic)
 ):
-    return ytmusic.search(q)
+    try:
+        result = ytmusic.search(q)
+        return result
+    except Exception as e:
+        print("ERROR:", e)
+        raise
