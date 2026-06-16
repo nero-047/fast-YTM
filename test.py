@@ -1,7 +1,7 @@
 from ytmusicapi import YTMusic
 
-yt = YTMusic(location="IN")
+yt = YTMusic()
 
-moods = yt.get_song_credits("MPTCiKLU7z_xdYQ")
+charts = yt.get_charts("ZZ")
 
-print(moods)
+print(charts.keys())

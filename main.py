@@ -23,9 +23,16 @@ app.include_router(radio_router)
 app.include_router(lyrics_router)
 app.include_router(charts_router)
 app.include_router(discover_router)
+
 @app.get("/")
 async def root():
     return {
         "service": "ytmusic-api",
         "status": "running"
+    }
+
+@app.get("/health")
+async def health():
+    return {
+        "status": "ok"
     }

@@ -24,12 +24,11 @@ router = APIRouter(
 
 @router.get("")
 async def get_charts(
-    ytmusic: YTMusicClient = Depends(
-        get_ytmusic
-    )
+    country: str = "ZZ",
+    ytmusic: YTMusicClient = Depends(get_ytmusic)
 ):
 
-    cache_key = "charts"
+    cache_key = f"charts_{country}"
 
     cached = get_cache(
         cache_key
@@ -38,7 +37,7 @@ async def get_charts(
     if cached:
         return cached
 
-    result = ytmusic.get_charts()
+    result = ytmusic.get_charts(country=country)
 
     set_cache(
         cache_key,

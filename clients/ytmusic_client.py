@@ -50,8 +50,11 @@ class YTMusicClient:
             browse_id
         )
     
-    def get_charts(self):
-        return self.client.get_charts()
+    def get_charts(
+    self,
+    country: str = "ZZ"
+    ):
+        return self.client.get_charts(country)
 
 
     def get_mood_categories(self):
