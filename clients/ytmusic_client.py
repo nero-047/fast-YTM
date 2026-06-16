@@ -3,7 +3,7 @@ from ytmusicapi import YTMusic
 
 class YTMusicClient:
     def __init__(self):
-        self.client = YTMusic()
+        self.client = YTMusic(location="KR")
 
     def search(
         self,

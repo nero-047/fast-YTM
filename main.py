@@ -6,6 +6,8 @@ from routes.playlists import router as playlists_router
 from routes.tracks import router as tracks_router
 from routes.radio import router as radio_router
 from routes.lyrics import router as lyrics_router
+from routes.charts import router as charts_router
+from routes.discover import router as discover_router
 
 app = FastAPI(
     title="Fast YTM API",
@@ -19,7 +21,8 @@ app.include_router(playlists_router)
 app.include_router(tracks_router)
 app.include_router(radio_router)
 app.include_router(lyrics_router)
-
+app.include_router(charts_router)
+app.include_router(discover_router)
 @app.get("/")
 async def root():
     return {
